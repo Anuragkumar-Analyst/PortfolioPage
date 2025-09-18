@@ -1,39 +1,241 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Registration Form</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anurag Kumar — Resume</title>
+  <style>
+    :root {
+      --primary: #004080;
+      --secondary: #0073e6;
+      --bg: #f4f8fb;
+      --text: #222;
+      --card: #fff;
+    }
+    body.dark {
+      --primary: #111;
+      --secondary: #1e90ff;
+      --bg: #181818;
+      --text: #f0f0f0;
+      --card: #242424;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      transition: all 0.3s ease;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      position: relative;
+    }
+    header h1 { margin: 0; font-size: 2.8rem; }
+    header p { margin: .5rem 0 0; font-size: 1.2rem; color: #e0ecff; }
+    .toggle-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #fff;
+      color: var(--primary);
+      border: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav {
+      background: var(--primary);
+      padding: .8rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color .3s;
+    }
+    nav a:hover { color: #ffeb99; }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+    h2 {
+      border-bottom: 2px solid var(--secondary);
+      display: inline-block;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+    ul { margin: .5rem 0 1.5rem; padding-left: 20px; }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 1rem;
+    }
+    .skill {
+      background: var(--card);
+      padding: .6rem 1rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary);
+      box-shadow: 0 2px 5px rgba(0,0,0,.1);
+      transition: transform .3s;
+    }
+    .skill:hover { transform: translateY(-4px); }
+    .project {
+      background: var(--card);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1.2rem;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,.1);
+      transition: transform .3s;
+    }
+    .project:hover { transform: translateY(-5px); }
+    .resume-btn {
+      display: inline-block;
+      padding: .8rem 1.4rem;
+      background: var(--secondary);
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background .3s;
+    }
+    .resume-btn:hover { background: #005bb5; }
+    footer {
+      text-align: center;
+      background: #111;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    .contact-info p { margin: .5rem 0; }
+    .contact-info a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+  </style>
 </head>
 <body>
+  <header>
+    <h1>Anurag Kumar</h1>
+    <p>Aspiring Data Analyst</p>
+    <button class="toggle-btn" onclick="toggleMode()">🌙 Dark</button>
+  </header>
 
-    <h2>Registration Form</h2>
+  <nav>
+    <a href="#summary">Summary</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <form>
-        <!-- Name -->
-        Name: <input type="text" name="name"><br><br>
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p>Aspiring Data Analyst with strong knowledge of Python, SQL, Excel, and Power BI. Experienced in cleaning and analyzing datasets, building dashboards, and creating visualizations to extract insights. Eager to apply skills to real-world business problems.</p>
+  </section>
 
-        <!-- Email -->
-        Email: <input type="email" name="email"><br><br>
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>B.Tech (AI & ML)</strong> — Dr. A.P.J. Abdul Kalam Technical University (2022–2026)</p>
+    <p>CGPA: 7.5</p>
+  </section>
 
-        <!-- Password -->
-        Password: <input type="password" name="password"><br><br>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">Python</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Excel</div>
+      <div class="skill">Power BI</div>
+      <div class="skill">Tableau</div>
+      <div class="skill">Jupyter Notebook</div>
+      <div class="skill">VS Code</div>
+    </div>
+  </section>
 
-        <!-- Gender -->
-        Gender: 
-        <input type="radio" name="gender" value="male"> Male
-        <input type="radio" name="gender" value="female"> Female
-        <br><br>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>AI-powered 2D & 3D Data Visualization</h3>
+      <ul>
+        <li>Created 2D and 3D visualizations using Python.</li>
+        <li>Cleaned and analyzed datasets for insights.</li>
+        <li>Presented insights in interactive visual format.</li>
+      </ul>
+    </div>
+    <div class="project">
+      <h3>Sales Performance Dashboard (Power BI)</h3>
+      <ul>
+        <li>Built interactive dashboard to track sales and profit metrics.</li>
+        <li>Used Power Query for cleaning and DAX for KPIs.</li>
+        <li>Visualized top products and regional performance.</li>
+      </ul>
+    </div>
+  </section>
 
-        <!-- Hobbies -->
-        Hobbies: 
-        <input type="checkbox" name="hobby" value="reading"> Reading
-        <input type="checkbox" name="hobby" value="sports"> Sports
-        <input type="checkbox" name="hobby" value="music"> Music
-        <br><br>
+  <section id="certifications">
+    <h2>Certifications & Workshops</h2>
+    <ul>
+      <li>Deloitte — Data Analytics Job Simulation</li>
+      <li>Tata — GenAI Job Simulation</li>
+      <li>Be10x — AI Tools Workshop</li>
+      <li>AWS — Cloud Essentials Webinar</li>
+      <li>Freedom with AI — AI Masterclass (ISO Certified)</li>
+      <li>Be10x — Power BI Workshop</li>
+    </ul>
+  </section>
 
-        <!-- Submit -->
-        <input type="submit" value="Register">
-    </form>
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:anurag9090.annu@gmail.com">anurag9090.annu@gmail.com</a></p>
+      <p>Phone: 8506042968</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/anurag-kumar" target="_blank">linkedin.com/in/anurag-kumar</a></p>
+    </div>
+    <a href="Anurag_Resume_ATS.pdf" class="resume-btn" download>📄 Download Resume</a>
+  </section>
 
+  <footer>
+    <p>© 2025 Anurag Kumar — Resume Website</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Dark/Light Mode Toggle
+    function toggleMode() {
+      document.body.classList.toggle("dark");
+      const btn = document.querySelector(".toggle-btn");
+      if (document.body.classList.contains("dark")) {
+        btn.textContent = "☀️ Light";
+      } else {
+        btn.textContent = "🌙 Dark";
+      }
+    }
+  </script>
 </body>
 </html>
 
