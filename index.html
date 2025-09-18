@@ -1,29 +1,23 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Subjects and Marks</title>
+    <title>Simple Form</title>
 </head>
 <body>
-    <h2>My Subjects and Marks</h2>
+    <h2>Basic Form</h2>
 
-    <table border="1" cellpadding="8" cellspacing="0">
-        <tr>
-            <th>Subject</th>
-            <th>Marks</th>
-        </tr>
-        <tr>
-            <td>Mathematics</td>
-            <td>85</td>
-        </tr>
-        <tr>
-            <td>Computer Science</td>
-            <td>90</td>
-        </tr>
-        <tr>
-            <td>English</td>
-            <td>78</td>
-        </tr>
-    </table>
+    <form>
+        <!-- Name Field -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <!-- Email Field -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+    </form>
 
 </body>
 </html>
