@@ -1,108 +1,29 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>My Favorite Movies & Foods</title>
-  <style>
-    :root{
-      --bg: #f7fbff;
-      --card: #ffffff;
-      --accent: #0f62fe;
-      --muted: #6b7280;
-      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-    }
-    body{
-      margin:0;
-      min-height:100vh;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      background:linear-gradient(180deg, var(--bg), #eef6ff);
-      color:#111827;
-      padding:2rem;
-    }
-    .container{
-      width:100%;
-      max-width:700px;
-      background:var(--card);
-      border-radius:12px;
-      box-shadow:0 10px 30px rgba(15,23,42,0.08);
-      padding:28px;
-    }
-    h1{
-      margin:0 0 6px 0;
-      font-size:1.6rem;
-    }
-    p.lead{
-      margin:0 0 18px 0;
-      color:var(--muted);
-      font-size:0.95rem;
-    }
-    .lists{
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap:20px;
-    }
-    .card{
-      background:linear-gradient(180deg, rgba(15,98,254,0.04), rgba(255,255,255,0.02));
-      border-radius:8px;
-      padding:16px;
-      min-height:140px;
-    }
-    ol, ul {
-      margin:10px 0 0 1.1rem;
-      padding:0;
-    }
-    li{
-      margin:8px 0;
-      line-height:1.4;
-    }
-    footer{
-      margin-top:18px;
-      color:var(--muted);
-      font-size:0.85rem;
-    }
-
-    @media (max-width:560px){
-      .lists{ grid-template-columns: 1fr; }
-    }
-  </style>
+    <title>Subjects and Marks</title>
 </head>
 <body>
-  <main class="container" role="main">
-    <h1>My Favorites</h1>
-    <p class="lead">A quick list showing my favorite movies (ordered) and favorite foods (unordered).</p>
+    <h2>My Subjects and Marks</h2>
 
-    <section class="lists" aria-label="Favorite lists">
-      <div class="card" aria-labelledby="movies-heading">
-        <h2 id="movies-heading" style="font-size:1rem; margin:0;">Favorite Movies (Ordered)</h2>
-        <!-- Ordered list: best (1) to less-best (n) -->
-        <ol>
-          <li>The Shawshank Redemption</li>
-          <li>Inception</li>
-          <li>Parasite</li>
-          <li>Fight Club</li>
-          <li>Paatal Lok (web-series) — favorite detective vibe</li>
-        </ol>
-      </div>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>78</td>
+        </tr>
+    </table>
 
-      <div class="card" aria-labelledby="foods-heading">
-        <h2 id="foods-heading" style="font-size:1rem; margin:0;">Favorite Foods (Unordered)</h2>
-        <!-- Unordered list: no ranking -->
-        <ul>
-          <li>Butter Panner</li>
-          <li>Pizza (extra cheese)</li>
-          <li>Masala Dosa</li>
-          <li>Gulab Jamun</li>
-          <li>Chaat (spicy street-food mix)</li>
-        </ul>
-      </div>
-    </section>
-
-    <footer>
-      Tip: edit the list items to replace these example favorites with your own.
-    </footer>
-  </main>
 </body>
 </html>
